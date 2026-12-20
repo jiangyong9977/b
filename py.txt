@@ -204,16 +204,16 @@ CCTV4k,http://10.0.0.88:8000/ysxw.php?id=cctv4k
 北京国际,http://ikuai.liyujia.cn:4022/rtp/225.1.8.131:8002
 北京卫视,http://sd3.playsth.fun:8888/rtp/225.1.8.21:8002
 
-北京卫视,http://10.0.0.88:8000/k-web/ku9/js/btime.js?id=573ib1kp5nk92irinpumbo9krlb
-北京卫视4K,http://10.0.0.88:8000/k-web/ku9/js/btime.js?id=5755n511tbk8flo40l4c71l0sdf
-北京文艺,http://10.0.0.88:8000/k-web/ku9/js/btime.js?id=54db6gi5vfj8r8q1e6r89imd64s
-北京纪实科教,http://10.0.0.88:8000/k-web/ku9/js/btime.js?id=53bn9rlalq08lmb8nf8iadoph0b
-北京影视,http://10.0.0.88:8000/k-web/ku9/js/btime.js?id=50mqo8t4n4e8gtarqr3orj9l93v
-北京财经,http://10.0.0.88:8000/k-web/ku9/js/btime.js?id=50e335k9dq488lb7jo44olp71f5
-北京体育休闲,http://10.0.0.88:8000/k-web/ku9/js/btime.js?id=54hv0f3pq079d4oiil2k12dkvsc
-北京生活,http://10.0.0.88:8000/k-web/ku9/js/btime.js?id=50j015rjrei9vmp3h8upblr41jf
-北京新闻,http://10.0.0.88:8000/k-web/ku9/js/btime.js?id=53gpt1ephlp86eor6ahtkg5b2hf
-北京卡酷少儿,http://10.0.0.88:8000/k-web/ku9/js/btime.js?id=55skfjq618b9kcq9tfjr5qllb7r
+北京卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/btime.js?id=573ib1kp5nk92irinpumbo9krlb
+北京卫视4K,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/btime.js?id=5755n511tbk8flo40l4c71l0sdf
+北京文艺,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/btime.js?id=54db6gi5vfj8r8q1e6r89imd64s
+北京纪实科教,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/btime.js?id=53bn9rlalq08lmb8nf8iadoph0b
+北京影视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/btime.js?id=50mqo8t4n4e8gtarqr3orj9l93v
+北京财经,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/btime.js?id=50e335k9dq488lb7jo44olp71f5
+北京体育休闲,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/btime.js?id=54hv0f3pq079d4oiil2k12dkvsc
+北京生活,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/btime.js?id=50j015rjrei9vmp3h8upblr41jf
+北京新闻,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/btime.js?id=53gpt1ephlp86eor6ahtkg5b2hf
+北京卡酷少儿,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/btime.js?id=55skfjq618b9kcq9tfjr5qllb7r
 
 
 北京IPTV淘BABY,http://ikuai.liyujia.cn:4022/rtp/225.1.8.36:8002
@@ -350,10 +350,10 @@ CCTV4k,http://10.0.0.88:8000/ysxw.php?id=cctv4k
 丽水新闻综合,http://family-ph.vividnian.com:8188/udp/233.50.201.162:5140
 中国蓝直播,http://family-ph.vividnian.com:8188/udp/233.50.201.108:5140
 
-宁波-1,http://10.0.0.88:8000/k-web/ku9/js/nb.js?id=xwzh
-宁波-2,http://10.0.0.88:8000/k-web/ku9/js/nb.js?id=shsh
-宁波-3,http://10.0.0.88:8000/k-web/ku9/js/nb.js?id=whyl
-宁波-4,http://10.0.0.88:8000/k-web/ku9/js/nb.js?id=ysjc
+宁波-1,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nb.js?id=xwzh
+宁波-2,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nb.js?id=shsh
+宁波-3,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nb.js?id=whyl
+宁波-4,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nb.js?id=ysjc
 
 
 绍兴影视,http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
@@ -407,16 +407,16 @@ CCTV4k,http://10.0.0.88:8000/ysxw.php?id=cctv4k
 无锡都市资讯 HD,http://ubuntu.hjteam.cn:4022/udp/239.49.1.78:8000
 无锡新闻综合 HD,http://ubuntu.hjteam.cn:4022/udp/239.49.1.77:8000
 
-江苏卫视4k,http://10.0.0.88:8000/k-web/ku9/js/jstv.js?id=jsws4k
-江苏卫视,http://10.0.0.88:8000/k-web/ku9/js/jstv.js?id=jsws
-江苏城市,http://10.0.0.88:8000/k-web/ku9/js/jstv.js?id=jscs
-江苏综艺,http://10.0.0.88:8000/k-web/ku9/js/jstv.js?id=jszy
-江苏影视,http://10.0.0.88:8000/k-web/ku9/js/jstv.js?id=jsys
-江苏新闻,http://10.0.0.88:8000/k-web/ku9/js/jstv.js?id=jsxw
-江苏教育,http://10.0.0.88:8000/k-web/ku9/js/jstv.js?id=jsjy
-江苏体育休闲,http://10.0.0.88:8000/k-web/ku9/js/jstv.js?id=jsty
-江苏国际,http://10.0.0.88:8000/k-web/ku9/js/jstv.js?id=jsgj
-优漫卡通,http://10.0.0.88:8000/k-web/ku9/js/jstv.js?id=ymkt
+江苏卫视4k,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/js.js?id=jsws4k
+江苏卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/js.js?id=jsws
+江苏城市,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/js.js?id=jscs
+江苏综艺,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/js.js?id=jszy
+江苏影视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/js.js?id=jsys
+江苏新闻,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/js.js?id=jsxw
+江苏教育,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/js.js?id=jsjy
+江苏体育休闲,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/js.js?id=jsty
+江苏国际,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/js.js?id=jsgj
+优漫卡通,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/js.js?id=ymkt
 
 南京新闻,http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
 南京少儿,http://nklive.nbs.cn/hls/e0981f3f-1a20-4a59-b8d1-17feb83a4610/index.m3u8
@@ -431,20 +431,24 @@ CCTV4k,http://10.0.0.88:8000/ysxw.php?id=cctv4k
 苏州生活资讯,https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
 苏州4k,https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
 
+无锡新闻综合,https://stream.thmz.com/wxtv1/playlist.m3u8
+无锡娱乐,https://stream.thmz.com/wxtv2/playlist.m3u8
+
+
 无锡娱乐,http://stream.thmz.com/wxtv2/sd/live.m3u8?zjiangsd
 无锡新闻综合,http://stream.thmz.com/wxtv1/sd/live.m3u8?zjiangsd
 无锡生活,http://stream.thmz.com/wxtv4/sd/live.m3u8?zjiangsd
 无锡经济,http://stream.thmz.com/wxtv5/sd/live.m3u8?zjiangsd
 无锡都市资讯,http://stream.thmz.com/wxtv3/sd/live.m3u8?zjiangsd
-南通1,http://10.0.0.88:8000/k-web/ku9/js/nantong.js?id=nttv1
-南通2,http://10.0.0.88:8000/k-web/ku9/js/nantong.js?id=nttv2
-南通3,http://10.0.0.88:8000/k-web/ku9/js/nantong.js?id=nttv3
+南通1,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nantong.js?id=nttv1
+南通2,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nantong.js?id=nttv2
+南通3,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nantong.js?id=nttv3
 镇江新闻综合,http://zjtv-wshls.homecdn.com/live/2aa50.m3u8
 镇江公共,http://zjtv-wshls.homecdn.com/live/2aa16.m3u8
 
-扬州新闻,http://10.0.0.88:8000/k-web/ku9/js/yangzhou.js?id=yzxw
-扬州民生,http://10.0.0.88:8000/k-web/ku9/js/yangzhou.js?id=yzcs
-扬州江都,http://10.0.0.88:8000/k-web/ku9/js/yangzhou.js?id=yzjd
+扬州新闻,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/yangzhou.js?id=yzxw
+扬州民生,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/yangzhou.js?id=yzcs
+扬州江都,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/yangzhou.js?id=yzjd
 徐州1,https://pull.nicewifi.cn/live/xztv01.m3u8
 徐州2,https://pull.nicewifi.cn/live/xztv02.m3u8
 徐州3,https://pull.nicewifi.cn/live/xztv03.m3u8
@@ -737,12 +741,6 @@ TVB Plus,https://smt.1678520.xyz/163189/tvbp
 芜湖新闻综合,http://live.ahsx.ahtv.cn/live/whxw.m3u8?txSecret=5a28c409c52749559bad424e84226e61&txTime=70db6800
 宣城综合,http://live.ahsx.ahtv.cn/live/xctv.m3u8?txSecret=e0dd62ab8bf4bba4a6e1e0ed53639019&txTime=70db6800
 
-
-安徽影视,http://60.174.64.25:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&down=1
-安徽科教,http://60.174.64.25:85/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&down=1
-安徽综艺,http://60.174.64.25:85/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&down=1
-安徽公共,http://60.174.64.25:85/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&down=1
-安徽经济生活,http://60.174.64.25:85/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
 
 CCTV1,http://nicolethree.top:8188/rtp/238.1.78.166:7200
 CCTV2,http://nicolethree.top:8188/rtp/238.1.78.235:7752
@@ -1061,22 +1059,6 @@ CETV-4,http://nicolethree.top:8188/rtp/238.1.78.107:6728
 广西频道,#genre#
 
 
-广西影视,http://54ok.top:9003/rtp/239.81.0.250:4056
-广西卫视,http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
-广西都市,http://38.75.136.137:98/gslb/dsdqpub/gxds.m3u8?auth=testpub
-广西国际,http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub
-广西新闻,http://38.75.136.137:98/gslb/dsdqpub/gxxw.m3u8?auth=testpub
-广西移动,http://38.75.136.137:98/gslb/dsdqpub/gxyd.m3u8?auth=testpub
-广西影视,http://38.75.136.137:98/gslb/dsdqpub/gxys.m3u8?auth=testpub
-广西综艺旅游,http://38.75.136.137:98/gslb/dsdqpub/gxzy.m3u8?auth=testpub
-
-广西卫视,http://123.115.202.110:5001/proxy/gxtv-gxws.m3u8
-广西综艺旅游,http://123.115.202.110:5001/proxy/gxtv-zyly.m3u8
-广西都市,http://123.115.202.110:5001/proxy/gxtv-ds.m3u8
-广西影视,http://123.115.202.110:5001/proxy/gxtv-ys.m3u8
-广西新闻,http://123.115.202.110:5001/proxy/gxtv-xw.m3u8
-广西国际,http://123.115.202.110:5001/proxy/gxtv-gj.m3u8
-广西移动,http://123.115.202.110:5001/proxy/gxtv-yd.m3u8
 
 
 南宁新闻综合,http://hls.nntv.cn/nnlive/XWZH_24.m3u8
@@ -1114,22 +1096,16 @@ CETV-4,http://nicolethree.top:8188/rtp/238.1.78.107:6728
 山东教育卫视,http://144.255.147.56:5140/%E5%B1%B1%E4%B8%9C%E6%9C%AC%E5%9C%B0/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86%E9%AB%98%E6%B8%85
 
 
-山东卫视,http://10.0.0.88:8000/sdtv.php?id=sdws
-山东齐鲁,http://10.0.0.88:8000/sdtv.php?id=qlpd
-山东新闻,http://10.0.0.88:8000/sdtv.php?id=xwpd
-山东体育休闲,http://10.0.0.88:8000/sdtv.php?id=txyx
-山东生活,http://10.0.0.88:8000/sdtv.php?id=shpd
-山东综艺,http://10.0.0.88:8000/sdtv.php?id=zypd
-山东农科,http://10.0.0.88:8000/sdtv.php?id=nkpd
-山东文旅,http://10.0.0.88:8000/sdtv.php?id=wlpd
-山东少儿,http://10.0.0.88:8000/sdtv.php?id=sepd
 
-济南新闻综合频道,http://10.0.0.88:8000/k-web/ku9/js/sdjn.js?id=1676
-济南都市频道,http://10.0.0.88:8000/k-web/ku9/js/sdjn.js?id=1807
-济南文旅体育频道,http://10.0.0.88:8000/k-web/ku9/js/sdjn.js?id=1842
-济南生活频道,http://10.0.0.88:8000/k-web/ku9/js/sdjn.js?id=1855
-济南少儿频道,http://10.0.0.88:8000/k-web/ku9/js/sdjn.js?id=2234
-济南鲁中频道,http://10.0.0.88:8000/k-web/ku9/js/sdjn.js?id=1857
+山东卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sd.js?id=sdtv
+山东齐鲁,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sd.js?id=qlpd
+山东新闻,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sd.js?id=ggpd
+山东体育,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sd.js?id=typd
+山东生活,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sd.js?id=shpd
+山东综艺,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sd.js?id=zypd
+山东农科,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sd.js?id=nkpd
+山东文旅,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sd.js?id=yspd
+山东少儿,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sd.js?id=sepd
 
 
 
@@ -1138,23 +1114,23 @@ CETV-4,http://nicolethree.top:8188/rtp/238.1.78.107:6728
 
 
 
-山西卫视,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=sxws
-山西经济,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=sxjj
-山西影视,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=sxys
-山西社会与法治,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=sxshfz
-山西文体生活,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=sxwtsh
-山西黄河,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=sxhh
-太原新闻综合,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=ty1
-大同新闻综合,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=dt1
-阳泉新闻综合,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=yq1
-长治新闻综合,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=cz1
-晋城新闻综合,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=jc1
-朔州新闻综合,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=sz1
-晋中综合,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=jz1
-运城新闻综合,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=yc1
-忻州综合,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=xz1
-临汾新闻综合,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=lf1
-吕梁新闻综合,http://10.0.0.88:8000/k-web/ku9/js/sxtv.js?id=ll1
+山西卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=sxws
+山西经济,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=sxjj
+山西影视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=sxys
+山西社会与法治,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=sxshfz
+山西文体生活,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=sxwtsh
+山西黄河,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=sxhh
+太原新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=ty1
+大同新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=dt1
+阳泉新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=yq1
+长治新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=cz1
+晋城新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=jc1
+朔州新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=sz1
+晋中综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=jz1
+运城新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=yc1
+忻州综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=xz1
+临汾新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=lf1
+吕梁新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/sx.js?id=ll1
 
 
 
@@ -1172,26 +1148,26 @@ CETV-4,http://nicolethree.top:8188/rtp/238.1.78.107:6728
 
 
 
-东南卫视,http://10.0.0.88:8000/k-web/ku9/js/fjtv.js?id=dnws
-海峡卫视,http://10.0.0.88:8000/k-web/ku9/js/fjtv.js?id=hxws
-厦门卫视,http://10.0.0.88:8000/k-web/ku9/js/fjtv.js?id=xmws
-福建综合频道,http://10.0.0.88:8000/k-web/ku9/js/fjtv.js?id=fjzh
-福建新闻频道,http://10.0.0.88:8000/k-web/ku9/js/fjtv.js?id=fjxw
-福建少儿频道,http://10.0.0.88:8000/k-web/ku9/js/fjtv.js?id=fjse
-福建旅游频道,http://10.0.0.88:8000/k-web/ku9/js/fjtv.js?id=fjly
+东南卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/fujian.js?id=dnws
+海峡卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/fujian.js?id=hxws
+厦门卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/fujian.js?id=xmws
+福建综合频道,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/fujian.js?id=fjzh
+福建新闻频道,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/fujian.js?id=fjxw
+福建少儿频道,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/fujian.js?id=fjse
+福建旅游频道,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/fujian.js?id=fjly
 
 
 海南频道,#genre#
 
 
 
-海南卫视,http://10.0.0.88:8000/k-web/ku9/js/hnws.js?id=hnws
-海南三沙卫视,http://10.0.0.88:8000/k-web/ku9/js/hnws.js?id=ssws
-海南自贸,http://10.0.0.88:8000/k-web/ku9/js/hnws.js?id=jjpd
-海南新闻,http://10.0.0.88:8000/k-web/ku9/js/hnws.js?id=xwpd
-海南公共,http://10.0.0.88:8000/k-web/ku9/js/hnws.js?id=ggpd
-海南文旅,http://10.0.0.88:8000/k-web/ku9/js/hnws.js?id=wlpd
-海南少儿,http://10.0.0.88:8000/k-web/ku9/js/hnws.js?id=sepd
+海南卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/hain.js?id=hnws
+海南三沙卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/hain.js?id=ssws
+海南自贸,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/hain.js?id=jjpd
+海南新闻,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/hain.js?id=xwpd
+海南公共,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/hain.js?id=ggpd
+海南文旅,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/hain.js?id=wlpd
+海南少儿,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/hain.js?id=sepd
 海口综合,https://live2.hkbtv.cn/live/tv2501.m3u8?raw=1
 海口生活娱乐,https://live2.hkbtv.cn/live/tv2502.m3u8?raw=1
 海口城乡经济,https://live2.hkbtv.cn/live/tv2503.m3u8?raw=1
@@ -1219,14 +1195,14 @@ CETV-4,http://nicolethree.top:8188/rtp/238.1.78.107:6728
 陕西西部电影,http://tiger81.i234.me:8888/rtp/239.111.205.102:5140
 农林卫视,http://tiger81.i234.me:8888/rtp/239.109.205.133:8998
 
-陕西卫视,http://10.0.0.88:8000/k-web/ku9/js/shanxi.js?id=1131
-陕西新闻资讯,http://10.0.0.88:8000/k-web/ku9/js/shanxi.js?id=1127
-陕西都市青春,http://10.0.0.88:8000/k-web/ku9/js/shanxi.js?id=1128
-陕西银龄,http://10.0.0.88:8000/k-web/ku9/js/shanxi.js?id=1129
-陕西秦腔,http://10.0.0.88:8000/k-web/ku9/js/shanxi.js?id=1130
-陕西体育休闲,http://10.0.0.88:8000/k-web/ku9/js/shanxi.js?id=1179
-农林卫视,http://10.0.0.88:8000/k-web/ku9/js/shanxi.js?id=1126
-移动电视,http://10.0.0.88:8000/k-web/ku9/js/shanxi.js?id=1242
+陕西卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/shanxi.js?id=1131
+陕西新闻资讯,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/shanxi.js?id=1127
+陕西都市青春,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/shanxi.js?id=1128
+陕西银龄,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/shanxi.js?id=1129
+陕西秦腔,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/shanxi.js?id=1130
+陕西体育休闲,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/shanxi.js?id=1179
+农林卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/shanxi.js?id=1126
+移动电视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/shanxi.js?id=1242
 
 西安新闻,http://xatv-yt.xiancity.cn/live/1/index.m3u8
 西安都市,http://xatv-yt.xiancity.cn/live/2/index.m3u8
@@ -1277,31 +1253,11 @@ CETV-4,http://nicolethree.top:8188/rtp/238.1.78.107:6728
 
 
 
-成都新闻频道,http://10.0.0.88:8000/k-web/ku9/js/chengdu.js?id=cdtv1&fmt=hd
-成都经济频道,http://10.0.0.88:8000/k-web/ku9/js/chengdu.js?id=cdtv2&fmt=hd
-成都生活频道,http://10.0.0.88:8000/k-web/ku9/js/chengdu.js?id=cdtv3&fmt=hd
-成都影视频道,http://10.0.0.88:8000/k-web/ku9/js/chengdu.js?id=cdtv4&fmt=hd
-成都公共频道,http://10.0.0.88:8000/k-web/ku9/js/chengdu.js?id=cdtv5&fmt=hd
-成都少儿频道,http://10.0.0.88:8000/k-web/ku9/js/chengdu.js?id=cdtv6&fmt=hd
-成都蓉城先锋,http://10.0.0.88:8000/k-web/ku9/js/chengdu.js?id=cdrcxf&fmt=hd
-
-四川卫视4K,http://10.0.0.88:8000/k-web/ku9/js/sctv.js?id=scws4k
-四川卫视,http://10.0.0.88:8000/k-web/ku9/js/sctv.js?id=scws
-四川新闻,http://10.0.0.88:8000/k-web/ku9/js/sctv.js?id=scxw
-四川经济,http://10.0.0.88:8000/k-web/ku9/js/sctv.js?id=scjj
-四川文化旅游,http://10.0.0.88:8000/k-web/ku9/js/sctv.js?id=scwhly
-四川影视文艺,http://10.0.0.88:8000/k-web/ku9/js/sctv.js?id=scyswy
-四川妇女儿童,http://10.0.0.88:8000/k-web/ku9/js/sctv.js?id=scfnet
-四川星空购物,http://10.0.0.88:8000/k-web/ku9/js/sctv.js?id=scxkgw
-四川乡村,http://10.0.0.88:8000/k-web/ku9/js/sctv.js?id=scxc
-康巴卫视,http://10.0.0.88:8000/k-web/ku9/js/sctv.js?id=kbws
-
-
 云南频道,#genre#
-云南卫视,http://10.0.0.88:8000/k-web/ku9/js/yunnan.js?id=ynws
-云南都市,http://10.0.0.88:8000/k-web/ku9/js/yunnan.js?id=ynds
-云南康旅,http://10.0.0.88:8000/k-web/ku9/js/yunnan.js?id=ynkl
-云南娱乐,http://10.0.0.88:8000/k-web/ku9/js/yunnan.js?id=ynyl
+云南卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/yunnan.js?id=ynws
+云南都市,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/yunnan.js?id=ynds
+云南康旅,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/yunnan.js?id=ynkl
+云南娱乐,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/yunnan.js?id=ynyl
 
 
 河北频道,#genre#
@@ -1350,13 +1306,13 @@ CETV-4,http://nicolethree.top:8188/rtp/238.1.78.107:6728
 保定公共频道,http://phototool.xlangnan.cn:8189/rtp/239.254.200.145:6000
 保定生活健康,http://phototool.xlangnan.cn:8189/rtp/239.254.200.146:6000
 
-河北卫视,http://10.0.0.88:8000/k-web/ku9/js/hebei.js?id=hbws
-河北经济生活,http://10.0.0.88:8000/k-web/ku9/js/hebei.js?id=hbjj
-河北都市,http://10.0.0.88:8000/k-web/ku9/js/hebei.js?id=hbds
-河北影视剧,http://10.0.0.88:8000/k-web/ku9/js/hebei.js?id=hbys
-河北农民,http://10.0.0.88:8000/k-web/ku9/js/hebei.js?id=nmpd
-河北少儿科教,http://10.0.0.88:8000/k-web/ku9/js/hebei.js?id=hbse
-河北公共,http://10.0.0.88:8000/k-web/ku9/js/hebei.js?id=hbgg
+河北卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/hebei.js?id=hbws
+河北经济生活,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/hebei.js?id=hbjj
+河北都市,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/hebei.js?id=hbds
+河北影视剧,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/hebei.js?id=hbys
+河北农民,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/hebei.js?id=nmpd
+河北少儿科教,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/hebei.js?id=hbse
+河北公共,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/hebei.js?id=hbgg
 
 
 
@@ -1366,20 +1322,20 @@ CETV-4,http://nicolethree.top:8188/rtp/238.1.78.107:6728
 
 
 
-河南卫视,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=hnws
-河南都市,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=hnds
-河南民生,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=hnms
-河南法治,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=hnfz
-河南电视剧,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=hndsj
-河南新闻,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=hnxw
-河南公共,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=hngg
-河南乡村,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=hnxc
-河南梨园,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=hnly
-文物宝库,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=wwbk
-武术世界,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=wspd
-河南曲艺,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=hnqy
-移动戏曲,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=ydxj
-象视界,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=xsj
+河南卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=hnws
+河南都市,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=hnds
+河南民生,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=hnms
+河南法治,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=hnfz
+河南电视剧,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=hndsj
+河南新闻,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=hnxw
+河南公共,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=hngg
+河南乡村,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=hnxc
+河南梨园,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=hnly
+文物宝库,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=wwbk
+武术世界,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=wspd
+河南曲艺,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=hnqy
+移动戏曲,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=ydxj
+象视界,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=xsj
 
 河南卫视,http://server.juzhijian.com:8822/rtp/239.16.10.119:2000
 河南都市,http://server.juzhijian.com:8822/rtp/239.16.10.120:2000
@@ -1402,47 +1358,60 @@ CETV-4,http://nicolethree.top:8188/rtp/238.1.78.107:6728
 
 
 
-郑州新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=zz1
-开封新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=kf1
-洛阳新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=ly1
-安阳新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=ay1
-鹤壁新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=hb1
-新乡新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=xx1
-焦作新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=jz1
-濮阳新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=py1
-许昌新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=xc1
-漯河新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=lh1
-三门峡新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=smx1
-南阳新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=ny1
-商丘新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=sq1
-信阳新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=xy1
-周口新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=zk1
-驻马店新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=zmd1
-济源新闻综合,http://10.0.0.88:8000/k-web/ku9/js/henan.js?id=jy1
-
-
+郑州新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=zz1
+开封新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=kf1
+洛阳新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=ly1
+安阳新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=ay1
+鹤壁新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=hb1
+新乡新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=xx1
+焦作新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=jz1
+濮阳新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=py1
+许昌新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=xc1
+漯河新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=lh1
+三门峡新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=smx1
+南阳新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=ny1
+商丘新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=sq1
+信阳新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=xy1
+周口新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=zk1
+驻马店新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=zmd1
+济源新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/henan.js?id=jy1
+吉林频道,#genre#
+吉林卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/py/jst.py?id=jlws
+吉林都市,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/py/jst.py?id=jlds
+吉林生活,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/py/jst.py?id=jlsh
+吉林影视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/py/jst.py?id=jlys
+吉林乡村,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/py/jst.py?id=jlxc
+吉林综艺·文化,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/py/jst.py?id=jlzywh
+延边卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/py/jst.py?id=ydws
+长春综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/py/jst.py?id=cczh
+吉林市新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/py/jst.py?id=jlszh
+四平新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/py/jst.py?id=spzh
+辽源新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/py/jst.py?id=lyzh
+通化新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/py/jst.py?id=thzh
+白山新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/py/jst.py?id=bszh
+白城新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/py/jst.py?id=bczh
+松原新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/py/jst.py?id=syzh
 
 甘肃频道,#genre#
 
-甘肃卫视,http://10.0.0.88:8000/k-web/ku9/js/gansu.js?id=gsws
-甘肃文化影视,http://10.0.0.88:8000/k-web/ku9/js/gansu.js?id=gswh
-甘肃公共应急,http://10.0.0.88:8000/k-web/ku9/js/gansu.js?id=gsgg
-甘肃少儿频道,http://10.0.0.88:8000/k-web/ku9/js/gansu.js?id=gsse
-甘肃科教频道,http://10.0.0.88:8000/k-web/ku9/js/gansu.js?id=gskj
-甘肃移动电视,http://10.0.0.88:8000/k-web/ku9/js/gansu.js?id=gsyd
+甘肃卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/gansu.js?id=gsws
+甘肃文化影视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/gansu.js?id=gswh
+甘肃公共应急,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/gansu.js?id=gsgg
+甘肃少儿频道,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/gansu.js?id=gsse
+甘肃科教频道,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/gansu.js?id=gskj
+甘肃移动电视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/gansu.js?id=gsyd
 
 
 兰州新闻,https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
 兰州文旅,https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
-兰州新闻,http://61.178.227.57:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
-兰州旅游,http://61.178.227.57:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+
 青海频道,#genre#
 
 
-青海卫视,http://10.0.0.88:8000/k-web/ku9/js/qinghai.js?id=qhws
-青海都市,http://10.0.0.88:8000/k-web/ku9/js/qinghai.js?id=qhds
-青海经视,http://10.0.0.88:8000/k-web/ku9/js/qinghai.js?id=qhjs
-安多卫视,http://10.0.0.88:8000/k-web/ku9/js/qinghai.js?id=adws
+青海卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/qinghai.js?id=qhws
+青海都市,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/qinghai.js?id=qhds
+青海经视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/qinghai.js?id=qhjs
+安多卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/qinghai.js?id=adws
 西宁新闻综合,https://liveout.xntv.tv/a65jur/96iln2.flv
 西宁生活服务,https://liveout.xntv.tv/a65jur/90p2i1.flv
 青海卫视,http://klh950.3322.org:4000/rtp/239.120.1.64:8332
@@ -1457,14 +1426,30 @@ CETV-4,http://nicolethree.top:8188/rtp/238.1.78.107:6728
 海东综合,http://klh950.3322.org:4000/rtp/239.120.1.102:8328
 
 内蒙古频道,#genre#
-内蒙古卫视,http://123.115.202.110:5001/proxy/nmtv-satellite.m3u8
-内蒙古蒙古语卫视,http://123.115.202.110:5001/proxy/nmtv-mongolian-satellite.m3u8
-内蒙古新闻综合,http://123.115.202.110:5001/proxy/nmtv-news-general.m3u8
-内蒙古经济生活,http://123.115.202.110:5001/proxy/nmtv-economy-life.m3u8
-内蒙古少儿,http://123.115.202.110:5001/proxy/nmtv-kids.m3u8
-内蒙古文体娱乐,http://123.115.202.110:5001/proxy/nmtv-culture-sports.m3u8
-内蒙古农牧,http://123.115.202.110:5001/proxy/nmtv-agriculture.m3u8
-内蒙古蒙古语文化频道,http://123.115.202.110:5001/proxy/nmtv-mongolian-culture.m3u8
+
+内蒙古卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=nmws
+内蒙古蒙古语卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=nmmyws
+内蒙古新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=nmxwzh
+内蒙古经济生活,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=nmjjsh
+内蒙古少儿,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=nmse
+内蒙古文体娱乐,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=nmwtyl
+内蒙古农牧,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=nmnm
+内蒙古蒙古语文化,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=nmwh
+
+呼和浩特新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=hhht1
+包头新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=bt1
+乌海新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=wh1
+赤峰新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=cf1
+通辽新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=tl1
+鄂尔多斯新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=erds1
+呼伦贝尔新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=hlbe1
+巴彦淖尔新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=byle1
+乌兰察布新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=wlcb1
+兴安新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=xa1
+锡林郭勒综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=xlgl1
+阿拉善新闻综合,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/nm.js?id=als1
+
+
 呼和浩特新闻综合,http://play1-qk.nmtv.cn/live/1735545967595013.m3u8
 包头新闻综合,http://play1-qk.nmtv.cn/live/1735546150395017.m3u8
 赤峰新闻综合,http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
@@ -1479,9 +1464,9 @@ CETV-4,http://nicolethree.top:8188/rtp/238.1.78.107:6728
 锡林郭勒综合,http://play1-qk.nmtv.cn/live/1735546994821050.m3u8
 
 西藏频道,#genre#
-西藏卫视,http://10.0.0.88:8000/k-web/ku9/js/xizang.js?id=0
-西藏藏语,http://10.0.0.88:8000/k-web/ku9/js/xizang.js?id=1
-西藏影视文化,http://10.0.0.88:8000/k-web/ku9/js/xizang.js?id=2
+西藏卫视,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/xizang.js?id=0
+西藏藏语,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/xizang.js?id=1
+西藏影视文化,https://raw.giteeusercontent.com/jiuding9977/try/raw/master/k-web/ku9/js/xizang.js?id=2
 
 
 上海组播,#group#
